@@ -154,10 +154,11 @@ font-weight: 700;
     .hero h2 {
         font-size: 30px;
     }
+
     .hero p {
-    font-size: 16px;
-    line-height: 1.5;
-}
+        font-size: 16px;
+        line-height: 1.5;
+    }
 }
 
 .cursos {
@@ -215,4 +216,130 @@ font-weight: 700;
     object-fit: cover;
     border-radius: 8px;
     margin-bottom: 20px;
+}
+
+.btn-curso {
+    display: inline-block;
+    margin-top: 20px;
+    padding: 10px 22px;
+    background-color: #172B46;
+    color: white;
+    text-decoration: none;
+    border-radius: 8px;
+    font-weight: 600;
+    transition: 0.3s ease;
+}
+
+.btn-curso:hover {
+    background-color: #D99A54;
+    color: #172B46;
+    transform: translateY(-3px);
+}
+
+.diferenciais {
+    padding: 60px 20px;
+    text-align: center;
+    background-color: white;
+}
+
+.diferenciais h2 {
+    font-size: 32px;
+    color: #172B46;
+    margin-bottom: 40px;
+}
+
+.diferenciais-container {
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    flex-wrap: wrap;
+}
+
+.diferencial-card {
+    width: 300px;
+    padding: 30px;
+    background-color: #f5f5f5;
+    border-radius: 12px;
+    transition: transform 0.3s ease;
+}
+
+.diferencial-card:hover {
+    transform: translateY(-5px);
+}
+
+.diferencial-card h3 {
+    color: #172B46;
+    font-size: 22px;
+    margin-bottom: 15px;
+}
+
+.diferencial-card p {
+    color: #555555;
+    line-height: 1.5;
+}
+
+.icone-diferencial {
+    width: 40px;
+    height: 40px;
+    color: #D99A54;
+    margin-bottom: 20px;
+}
+
+.depoimentos {
+    padding: 60px 20px;
+    text-align: center;
+    background-color: #f5f5f5;
+}
+
+.depoimentos h2 {
+    font-size: 32px;
+    color: #172B46;
+    margin-bottom: 15px;
+}
+
+.depoimentos-subtitulo {
+    color: #555555;
+    font-size: 17px;
+    margin-bottom: 40px;
+}
+
+.depoimentos-container {
+    display: flex;
+    justify-content: center;
+    gap: 40px;
+    max-width: 1100px;
+    margin: auto;
+}
+
+.depoimento-card {
+    flex: 1;
+    text-align: left;
+}
+
+.depoimento-card p {
+    color: #555555;
+    line-height: 1.7;
+    margin-bottom: 20px;
+}
+
+.depoimento-card h3 {
+    color: #172B46;
+    margin-bottom: 5px;
+}
+
+.depoimento-card span {
+    color: #D99A54;
+    font-size: 14px;
+    font-weight: 600;
+}
+
+@media (max-width: 768px) {
+    .depoimentos-container {
+        flex-direction: column;
+        gap: 30px;
+    }
+
+    .depoimento-card {
+        text-align: center;
+    }
 }
