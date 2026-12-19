@@ -504,4 +504,532 @@ footer {
     .curso-imagem img {
         height: 250px;
     }
+    .como-funciona {
+    padding: 50px 20px;
+}
+
+.etapas-container {
+    flex-direction: column;
+    gap: 30px;
+}
+.missao-container {
+    flex-direction: column;
+    gap: 35px;
+}
+}
+
+.como-funciona {
+    padding: 70px 30px;
+    text-align: center;
+    background-color: white;
+}
+
+.como-funciona h2 {
+    font-size: 32px;
+    color: #172B46;
+    margin-bottom: 15px;
+}
+
+.como-funciona-intro {
+    color: #555555;
+    font-size: 17px;
+    line-height: 1.6;
+    max-width: 650px;
+    margin: 0 auto 45px;
+}
+
+.etapas-container {
+    display: flex;
+    justify-content: center;
+    gap: 40px;
+    max-width: 1100px;
+    margin: auto;
+}
+
+.etapa {
+    flex: 1;
+}
+
+.etapa h3 {
+    color: #D99A54;
+    font-size: 21px;
+    margin-bottom: 15px;
+}
+
+.etapa p {
+    color: #555555;
+    line-height: 1.6;
+}
+
+.sobre-intro {
+    padding: 70px 20px;
+    text-align: center;
+    background-color: #f5f5f5;
+}
+
+.sobre-intro h2 {
+    font-size: 36px;
+    color: #172B46;
+    margin-bottom: 20px;
+}
+
+.sobre-intro p {
+    font-size: 18px;
+    color: #555555;
+    line-height: 1.6;
+    max-width: 700px;
+    margin: auto;
+}
+
+.nossa-historia {
+    padding: 70px 40px;
+    background-color: white;
+}
+
+.historia-texto {
+    max-width: 900px;
+    margin: auto;
+}
+
+.historia-texto h2 {
+    font-size: 32px;
+    color: #172B46;
+    margin-bottom: 25px;
+}
+
+.historia-texto p {
+    font-size: 17px;
+    color: #555555;
+    line-height: 1.8;
+    margin-bottom: 15px;
+}
+
+.missao-valores {
+    padding: 70px 30px;
+    background-color: #f5f5f5;
+    text-align: center;
+}
+
+.missao-valores h2 {
+    font-size: 32px;
+    color: #172B46;
+    margin-bottom: 40px;
+}
+
+.missao-container {
+    display: flex;
+    justify-content: center;
+    gap: 60px;
+    max-width: 1000px;
+    margin: auto;
+}
+
+.missao-item {
+    flex: 1;
+}
+
+.missao-item h3 {
+    color: #D99A54;
+    font-size: 22px;
+    margin-bottom: 15px;
+}
+
+.missao-item p {
+    color: #555555;
+    line-height: 1.7;
+}
+
+.contato-intro {
+    padding: 70px 20px;
+    text-align: center;
+    background-color: #f5f5f5;
+}
+
+.contato-intro h2 {
+    font-size: 36px;
+    color: #172B46;
+    margin-bottom: 20px;
+}
+
+.contato-intro p {
+    font-size: 18px;
+    color: #555555;
+    line-height: 1.6;
+    max-width: 700px;
+    margin: auto;
+}
+
+.contato-formulario {
+    padding: 70px 20px;
+    background-color: white;
+}
+
+.formulario-container {
+    max-width: 650px;
+    margin: auto;
+}
+
+.formulario-container h2 {
+    color: #172B46;
+    font-size: 28px;
+    margin-bottom: 30px;
+    text-align: center;
+}
+
+.campo {
+    margin-bottom: 20px;
+}
+
+.campo label {
+    display: block;
+    color: #172B46;
+    margin-bottom: 8px;
+    font-weight: bold;
+}
+
+.campo input,
+.campo textarea {
+    width: 100%;
+    padding: 13px;
+    border: 1px solid #cccccc;
+    border-radius: 6px;
+    font-size: 16px;
+    font-family: inherit;
+}
+
+.campo textarea {
+    resize: vertical;
+}
+
+.campo input:focus,
+.campo textarea:focus {
+    outline: none;
+    border-color: #D99A54;
+}
+
+.formulario-container button {
+    background-color: #D99A54;
+    color: #172B46;
+    border: none;
+    padding: 14px 25px;
+    border-radius: 6px;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+
+.formulario-container button:hover {
+    background-color: #F0B875;
+}
+
+@media (max-width: 768px) {
+    .contato-intro {
+        padding: 50px 20px;
+    }
+
+    .contato-intro h2 {
+        font-size: 30px;
+    }
+
+    .contato-intro p {
+        font-size: 16px;
+    }
+
+    .contato-formulario {
+        padding: 50px 20px;
+    }
+
+    .formulario-container h2 {
+        font-size: 24px;
+    }
+
+    .formulario-container button {
+        width: 100%;
+    }
+}
+
+
+.login-page {
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 30px 20px;
+    background-color: #f5f5f5;
+}
+
+.login-container {
+    width: 100%;
+    max-width: 450px;
+    padding: 40px;
+    background-color: white;
+    border-radius: 12px;
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.08);
+}
+
+.login-container h1 {
+    color: #D99A54;
+    text-align: center;
+    font-size: 28px;
+    margin-bottom: 25px;
+}
+
+.login-container h2 {
+    color: #172B46;
+    text-align: center;
+    font-size: 25px;
+    margin-bottom: 10px;
+}
+
+.login-container > p {
+    color: #555555;
+    text-align: center;
+    line-height: 1.5;
+    margin-bottom: 30px;
+}
+
+.login-form .campo {
+    margin-bottom: 20px;
+}
+
+.recuperar-senha {
+    display: block;
+    text-align: right;
+    color: #172B46;
+    text-decoration: none;
+    margin-bottom: 25px;
+    font-size: 14px;
+}
+
+.recuperar-senha:hover {
+    color: #D99A54;
+}
+
+.login-form button[type="submit"] {
+    width: 100%;
+    padding: 14px;
+    background-color: #D99A54;
+    color: #172B46;
+    border: none;
+    border-radius: 6px;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+
+.login-form button:hover {
+    background-color: #F0B875;
+}
+
+.criar-conta {
+    margin-top: 25px;
+    font-size: 14px;
+}
+
+.criar-conta a,
+.voltar-inicio {
+    color: #172B46;
+    font-weight: bold;
+    text-decoration: none;
+}
+
+.criar-conta a:hover,
+.voltar-inicio:hover {
+    color: #D99A54;
+}
+
+.voltar-inicio {
+    display: block;
+    text-align: center;
+    margin-top: 20px;
+    font-size: 14px;
+}
+
+
+.cadastro-page {
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 30px 20px;
+    background-color: #f5f5f5;
+}
+
+.cadastro-container {
+    width: 100%;
+    max-width: 450px;
+    padding: 40px;
+    background-color: white;
+    border-radius: 12px;
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.08);
+}
+
+.cadastro-container h1 {
+    color: #D99A54;
+    text-align: center;
+    font-size: 28px;
+    margin-bottom: 25px;
+}
+
+.cadastro-container h2 {
+    color: #172B46;
+    text-align: center;
+    font-size: 25px;
+    margin-bottom: 10px;
+}
+
+.cadastro-container > p {
+    color: #555555;
+    text-align: center;
+    line-height: 1.5;
+    margin-bottom: 30px;
+}
+
+.cadastro-form .campo {
+    margin-bottom: 20px;
+}
+
+.cadastro-form button {
+    width: 100%;
+    padding: 14px;
+    background-color: #D99A54;
+    color: #172B46;
+    border: none;
+    border-radius: 6px;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+
+.cadastro-form button:hover {
+    background-color: #F0B875;
+}
+
+.login-link {
+    margin-top: 25px;
+    font-size: 14px;
+}
+
+.login-link a {
+    color: #172B46;
+    font-weight: bold;
+    text-decoration: none;
+}
+
+.login-link a:hover {
+    color: #D99A54;
+}
+
+.mostrar-senha {
+    display: block;
+    width: auto;
+    padding: 5px 0;
+    margin-top: 5px;
+    background: none;
+    border: none;
+    color: #172B46;
+    font-size: 14px;
+    cursor: pointer;
+}
+
+.mostrar-senha:hover {
+    color: #D99A54;
+}
+
+.cadastro-form button[type="submit"] {
+    width: 100%;
+    padding: 14px;
+    background-color: #D99A54;
+    color: #172B46;
+    border: none;
+    border-radius: 6px;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+
+.cadastro-form button[type="submit"]:hover {
+    background-color: #F0B875;
+}
+
+.cadastro-form .mostrar-senha {
+    display: block;
+    width: auto;
+    padding: 5px 0;
+    margin-top: 5px;
+    background: none;
+    border: none;
+    color: #172B46;
+    font-size: 14px;
+    font-weight: normal;
+    cursor: pointer;
+}
+
+.cadastro-form .mostrar-senha:hover {
+    color: #D99A54;
+}
+
+
+.recuperar-page {
+    min-height: 100vh;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 30px 20px;
+    background-color: #f5f5f5;
+}
+
+.recuperar-container {
+    width: 100%;
+    max-width: 450px;
+    padding: 40px;
+    background-color: white;
+    border-radius: 12px;
+    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.08);
+}
+
+.recuperar-container h1 {
+    color: #D99A54;
+    text-align: center;
+    font-size: 28px;
+    margin-bottom: 25px;
+}
+
+.recuperar-container h2 {
+    color: #172B46;
+    text-align: center;
+    font-size: 25px;
+    margin-bottom: 15px;
+}
+
+.recuperar-container > p {
+    color: #555555;
+    text-align: center;
+    line-height: 1.6;
+    margin-bottom: 30px;
+}
+
+.recuperar-form .campo {
+    margin-bottom: 25px;
+}
+
+.recuperar-form button {
+    width: 100%;
+    padding: 14px;
+    background-color: #D99A54;
+    color: #172B46;
+    border: none;
+    border-radius: 6px;
+    font-size: 16px;
+    font-weight: bold;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+
+.recuperar-form button:hover {
+    background-color: #F0B875;
 }
