@@ -75,3 +75,21 @@ botoesSenha.forEach((botao) => {
 
     });
 });
+
+const botoesPlay = document.querySelectorAll('.play-button');
+
+botoesPlay.forEach((botao) => {
+    botao.addEventListener('click', () => {
+
+        const controles = botao.parentElement.querySelector('.video-controles span');
+
+        if (botao.textContent === '▶') {
+            botao.textContent = 'Ⅱ';
+            controles.textContent = 'Ⅱ';
+        } else {
+            botao.textContent = '▶';
+            controles.textContent = '▶';
+        }
+
+    });
+});
